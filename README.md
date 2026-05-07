@@ -20,7 +20,7 @@ Migrated the application infrastructure to AWS to improve scalability and availa
 - Static/dynamic hosting
 - AWS infrastructure deployment
 
-  
+  ![Alt text](awsp2Schema.png)
 
 ---
 
@@ -36,6 +36,8 @@ Deployed the workload across multiple EC2 instances in separate Availability Zon
 - High availability architecture
 - EC2 deployment
 - Multi-AZ redundancy
+
+![Alt text](awsp3Schema.png)
 
 ---
 
@@ -78,3 +80,6 @@ Reviewed and corrected VPC networking configurations, routing, and security sett
 - VPC configuration
 - Network troubleshooting
 - Security groups and routing
+
+![Alt text](1.png)
+
