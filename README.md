@@ -47,7 +47,7 @@ I deployed the workload across multiple EC2 instances in separate Availability Z
 A scheduling algorithm application experienced memory and compute limitations.
 
 ### Solution
-Scaled EC2 infrastructure vertically by upgrading to larger instance types.
+I scaled EC2 infrastructure vertically by upgrading to larger instance types.
 
 ### Skills Demonstrated
 - Compute scaling
@@ -59,7 +59,7 @@ Scaled EC2 infrastructure vertically by upgrading to larger instance types.
 ## 4. Cloud Cost Optimization
 
 ### Objective
-Managed infrastructure deployments while balancing operational requirements and cloud costs.
+I managed infrastructure deployments while balancing operational requirements and cloud costs.
 
 ### Skills Demonstrated
 - Cloud economics
@@ -74,7 +74,7 @@ Managed infrastructure deployments while balancing operational requirements and 
 Post-migration infrastructure experienced connectivity issues between EC2 instances, databases, and the internet.
 
 ### Solution
-Reviewed and corrected VPC networking configurations, routing, and security settings.
+I reviewed and corrected VPC networking configurations, routing, and security settings.
 
 ### Skills Demonstrated
 - VPC configuration
