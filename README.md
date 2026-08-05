@@ -13,7 +13,7 @@ This project collection demonstrates hands-on AWS cloud architecture scenarios i
 The city website was unable to update real-time wave conditions for visitors.
 
 ### Solution
-Migrated the application infrastructure to AWS to improve scalability and availability.
+I migrated the application infrastructure to AWS to improve scalability and availability.
 
 ### Skills Demonstrated
 - Cloud migration
@@ -27,10 +27,10 @@ Migrated the application infrastructure to AWS to improve scalability and availa
 ## 2. High Availability Stabilization System
 
 ### Problem
-A physical server hosting computational stabilization modules showed signs of disk failure.
+A physical server hosting computational stabilization modules showed signs of disk failure at the island.
 
 ### Solution
-Deployed the workload across multiple EC2 instances in separate Availability Zones to improve fault tolerance and resiliency.
+I deployed the workload across multiple EC2 instances in separate Availability Zones to improve fault tolerance and resiliency.
 
 ### Skills Demonstrated
 - High availability architecture
