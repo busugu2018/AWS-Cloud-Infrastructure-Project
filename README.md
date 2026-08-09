@@ -7,7 +7,7 @@ This project collection demonstrates hands-on AWS cloud architecture scenarios i
 
 # Projects
 
-## 1. Website Migration for a town beach
+## 1. Website Migration 
 
 ### Problem
 The city website was unable to update real-time wave conditions for visitors.
@@ -27,7 +27,7 @@ I migrated the application infrastructure to AWS to improve scalability and avai
 ## 2. High Availability Stabilization System
 
 ### Problem
-A physical server hosting computational stabilization modules showed signs of disk failure at the island.
+A physical server hosting computational stabilization modules showed signs of disk failure.
 
 ### Solution
 I deployed the workload across multiple EC2 instances in separate Availability Zones to improve fault tolerance and resiliency.
