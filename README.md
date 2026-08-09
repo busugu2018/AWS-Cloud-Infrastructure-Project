@@ -7,7 +7,7 @@ This project collection demonstrates hands-on AWS cloud architecture scenarios i
 
 # Projects
 
-## 1. Website Migration for South Padre
+## 1. Website Migration for a town beach
 
 ### Problem
 The city website was unable to update real-time wave conditions for visitors.
